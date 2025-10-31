@@ -1,0 +1,192 @@
+/* =================== PART 1: Header & Navigation ================ */
+.open-sans-normal {
+    font-family: "Open Sans", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "width" 100;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* horizontally center */
+  flex-direction: column;
+  align-items: center;     /* vertically center (if needed) */
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 200px;
+  }
+  
+  .nav-title {
+    font-weight: 800;
+    font-size: 45px;
+  }
+  
+  nav ul {
+    display: flex;
+    align-items: center;
+  }
+  
+  nav ul li {
+    list-style: none;
+    margin: 50px;
+  }
+  
+  nav ul a {
+    text-decoration: none;
+    font-size: 20px;
+  }
+  
+  .text-primary {
+    color: rgb(255, 94, 0);
+  }
+  
+  .dark-2 {
+    color: #474747;
+  }
+  
+  .header {
+    background-image: url(../images/developer.png), url(../images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+  }
+
+.btn-primary{
+    background-color: orange;
+    color: white;
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+    display: ;
+    justify-content: center;
+
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    background-color: white;
+    padding: 20px;
+  }
+  
+  /* ====================== PART 2: Banner Section ================= */
+  .banner {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 35px 0 200px;
+  }
+  
+  .banner-content {
+    max-width: 580px;
+  }
+  
+  .banner-greetings {
+    font-size: 45px;
+    font-weight: 600;
+  }
+  
+  .banner-title {
+    font-weight: bold;
+    font-size: 45px;
+  }
+  
+  .banner-pic {
+    width: 580px;
+  }
+  
+  /* ======================= PART 3: About Section ================ */
+  .about {
+    border-radius: 10px;
+    padding: 130px 150px;
+    text-align: center;
+  }
+  
+  .about-items {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .item-description {
+    font-weight: 600;
+  }
+  
+  .secondary-bg {
+    background-color: #FFF8F3;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  /* ===================== PART 4: Skills Section ================ */
+  .skills-container {
+    display: flex;
+    gap: 24px;
+  }
+  
+  .skill {
+    padding: 30px;
+    box-shadow: 0 6px 50px 0 #D1D1D1;
+    border-radius: 5px;
+  }
+  @media screen and (max-width:576px){
+    .skills-container{
+        flex-direction:column
+    }
+  }
+  
+  /* ================= PART 5: Resume & Footer =============== */
+  .resume-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  
+  .resume-column {
+    width: 48%;
+  }
+  
+  .experience-title-description,
+  .experience-sub-title {
+    color: #757575;
+    margin: 20px;
+  }
+  
+  .resume hr {
+    margin: 30px 5px;
+  }
+  
+  .resume-download-cv {
+    margin-top: 50px;
+  }
+  
+  footer {
+    padding: 130px 230px;
+    display: flex;
+    gap: 100px;
+  }
+  
+  .footer-column {
+    width: 50%;
+  }
+  
+  footer input[type="text"] {
+    height: 64px;
+    border-radius: 5px;
+    border: 1px solid white;
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 24px;
+    background-color: transparent;
+    color: white;
+  }
+  
