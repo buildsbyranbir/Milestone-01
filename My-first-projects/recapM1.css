@@ -1,0 +1,16 @@
+nav li {
+    list-style: none ;
+    display: inline;
+    margin-right: 15px ;
+
+}
+
+/* text gulor niche underline remove korar jonno */
+nav li a{
+    text-decoration: none;
+}
+
+/* hover korle jeno bg change hoy tar jonno */
+nav li:hover{
+    background-color: aquamarine;
+}
