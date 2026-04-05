@@ -1,51 +1,77 @@
 <!DOCTYPE html>
+<!-- Eta bole je eta HTML5 document -->
+
 <html lang="en">
+<!-- language English set kora holo -->
 
 <head>
     <meta charset="UTF-8">
+    <!-- sob dhoroner character (UTF-8) support korar jonno -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- responsive design er jonno (mobile e thik moto dekhabe) -->
+
     <title>Document</title>
+    <!-- browser tab e jei name dekhabe -->
+
     <style>
-        td,
-        th {
-            border: 2px solid black;
-            padding: 5px 10px;
+        /* table er vitore sob td (data cell) ar th (header cell) design */
+        td, th {
+            border: 2px solid black; /* border add kora */
+            padding: 5px 10px;       /* vitore space deya */
         }
 
+        /* pura table design */
         table {
-            border-collapse: collapse;
-
+            border-collapse: collapse; /* border gula ek sathe merge hobe */
         }
     </style>
-        <link rel="stylesheet" href="for_transfer_video_table_form.css">
 
-    
+    <!-- external css file link kora -->
+    <link rel="stylesheet" href="for_transfer_video_table_form.css">
 </head>
 
 <body>
-    <!-- for transfer -->
+
+    <!-- navigation section (header part) -->
     <header>
         <nav>
             <ul>
+                <!-- video page e jawar link -->
                 <li><a href="media.html">Video</a></li>
+
+                <!-- table page e jawar link -->
                 <li><a href="table.html">Table</a></li>
+
+                <!-- form page e jawar link -->
                 <li><a href="form.html">Form</a></li>
             </ul>
         </nav>
     </header>
     
     <main>
+        <!-- main heading -->
         <h1>Html table</h1>
+
+        <!-- table start -->
         <table>
-            <caption><b>
+
+            <!-- table er title -->
+            <caption>
+                <b>
                     <h2>Employee Salary Table</h2>
-                </b></caption>
+                </b>
+            </caption>
+
+            <!-- table header part -->
             <thead>
-                <th>No.</th>
-                <th>Owner name</th>
-                <th>Company</th>
-                <th>Salary</th>
+                <th>No.</th>           <!-- serial number -->
+                <th>Owner name</th>    <!-- owner er name -->
+                <th>Company</th>       <!-- company name -->
+                <th>Salary</th>        <!-- salary -->
             </thead>
+
+            <!-- table row 1 -->
             <tr>
                 <td>1</td>
                 <td>Bill Gates</td>
@@ -53,6 +79,7 @@
                 <td>$1000</td>
             </tr>
 
+            <!-- table row 2 -->
             <tr>
                 <td>2</td>
                 <td>Steve Jobs</td>
@@ -60,28 +87,37 @@
                 <td>$1200</td>
             </tr>
 
+            <!-- table row 3 -->
             <tr>
                 <td>3</td>
                 <td>Larry Page</td>
                 <td>Founder of Google</td>
                 <td>$1100</td>
             </tr>
+
+            <!-- table row 4 -->
             <tr>
                 <td>4</td>
                 <td>Mark Zuckerberg</td>
                 <td>Founder of Facebook</td>
                 <td>$1300</td>
             </tr>
-            <tbody>
 
+            <!-- table body (ekhane normally sob data thake, kintu ekhane empty) -->
+            <tbody>
             </tbody>
+
+            <!-- table footer -->
             <tfoot>
                 <tr>
+                    <!-- colspan=4 mane 4 ta column jure ekta cell -->
                     <td colspan="4">Total employee 4</td>
                 </tr>
-
             </tfoot>
+
         </table>
+
+        <!-- table related tag gula list -->
         <ul>
             <li>Table: table</li>
             <li>table head: thead</li>
@@ -92,6 +128,6 @@
             <li>table header cell: th</li>
         </ul>
     </main>
-</body>
 
+</body>
 </html>
